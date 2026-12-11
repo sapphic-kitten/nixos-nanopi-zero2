@@ -11,7 +11,7 @@
     pkgs = nixpkgs.legacyPackages.${system};
   in {
     packages.${system} = {
-      kernel = import ./kernel.nix pkgs;
+      linux_6_18 = import ./kernel.nix pkgs;
       uboot = import ./uboot.nix pkgs;
     };
   };
